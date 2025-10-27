@@ -1,0 +1,44 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.*.sw*
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Secrets (never commit!)
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+.env.local
+.env.*.local
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# System files
+.cache/
+__pycache__/
+*.pyc
+
+# User-specific customizations
+config/custom/
+local/
